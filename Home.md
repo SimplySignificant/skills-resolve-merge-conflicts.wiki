@@ -1,1 +1,1 @@
-Welcome to the skills-resolve-merge-conflicts wiki!
+Welcome to the skills-resolve-merge-conflicts wiki!!
